@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Abdullah Alhamad 👋
 
-<!--
-**ttnss789-png/ttnss789-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Applied Computer Science Student | King Saud University
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently in my preparatory year at King Saud University, admitted to the Applied Computer Science program.
+
+I'm passionate about technology, software development, and artificial intelligence. I'm currently building my technical knowledge and exploring how technology can turn ideas into practical solutions.
+
+## Areas of Interest
+
+- 💻 Software Development
+- 🤖 Artificial Intelligence
+- 📱 Android Development
+- 🚘 Automotive Technology
+- 🎨 UI/UX Design
+
+## Currently Learning
+
+- Programming Fundamentals
+- Git & GitHub
+- Computer Science Fundamentals
+- AI-Assisted Software Development
+
+---
+
+Based in Riyadh, Saudi Arabia 🇸🇦
